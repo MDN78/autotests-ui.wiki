@@ -1,7 +1,8 @@
 Welcome to the autotests-ui wiki!
 
 
-### Завести пустую ветку, это можно сделать так:
+### Запуск автотестов на CI
+Завести пустую ветку, это можно сделать так:
 
 `git checkout --orphan gh-pages`
 
