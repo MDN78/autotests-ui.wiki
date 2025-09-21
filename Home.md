@@ -1,5 +1,11 @@
 Welcome to the autotests-ui wiki!
 
+### TESTS
+tests runs  
+```
+python -m pytest -m "regression"
+```
+
 
 ### Запуск автотестов на CI
 Завести пустую ветку, это можно сделать так:
