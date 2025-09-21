@@ -22,4 +22,6 @@ pip install ui-coverage-tool
 ```
 
 генерация отчета:  
-`ui-coverage-tool save-report` 
+```
+ui-coverage-tool save-report
+```
