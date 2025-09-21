@@ -17,7 +17,9 @@ Welcome to the autotests-ui wiki!
 ### ui-coverage-tool
 
 Установка приложения:  
-"""pip install ui-coverage-tool"""
+```
+pip install ui-coverage-tool
+```
 
 генерация отчета:  
-```ui-coverage-tool save-report``` 
+`ui-coverage-tool save-report` 
