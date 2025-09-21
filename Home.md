@@ -23,6 +23,8 @@ python -m pytest -m "regression"
 для работы CI/CD это не обязательно
 
 ### ui-coverage-tool  
+[UI COVERAGE TOOL official GitHub](https://github.com/Nikita-Filonov/ui-coverage-tool)  
+
 в HTML-документ сайта (тестовой среды) добавляется следующий скрипт:
 ```
 <script src="https://nikita-filonov.github.io/ui-coverage-report/agent.global.js"></script>
