@@ -13,3 +13,11 @@ Welcome to the autotests-ui wiki!
 `git push origin gh-pages`
 
 для работы CI/CD это не обязательно
+
+### ui-coverage-tool
+
+Установка приложения:  
+```pip install ui-coverage-tool```
+
+генерация отчета:  
+```ui-coverage-tool save-report``` 
